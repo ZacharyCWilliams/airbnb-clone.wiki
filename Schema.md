@@ -10,6 +10,7 @@
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique | 
 | `message_id` | integer | not null, foreign key |
+| `wallet` | integer | not null |
 
 ## `listings`
 
