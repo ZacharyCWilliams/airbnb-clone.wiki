@@ -12,7 +12,7 @@
 | `message_id` | integer | not null, foreign key |
 | `wallet` | integer | not null |
 
-a user has_many `messages`
+* a `user` has_many `messages`
 
 ## `listings`
 
@@ -27,8 +27,9 @@ a user has_many `messages`
 | `booking_id` | integer | not null, foreign key | 
 | `photo_id` | integer | not null, foreign key |
 
-a `listing` belongs_to a `host`
-a `listing` has_many `photos`
+* a `listing` belongs_to a `host`
+* a `listing` has_many `photos`
+* a `listing` has_many `bookings`
 
 ## `hosts`
 
@@ -39,8 +40,8 @@ a `listing` has_many `photos`
 | `message_id` | text | optional, foreign key |
 | `listing_id` | integer | not null, foreign key | 
 
-a host has_many `listings`
-a host has_many `messages`
+* a `host` has_many `listings`
+* a `host` has_many `messages`
 
 
 ## `messages`
@@ -62,6 +63,8 @@ a `message` belongs_to a `user`
 | `id` | integer | not null, primary key |
 | `date_range` | integer | not null |
 | `listing_id` | string | not null, foreign key |  
+
+* a `booking` belongs_to a listing
 
 ## `Photos`
 
