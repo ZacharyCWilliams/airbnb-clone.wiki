@@ -53,8 +53,8 @@
 | `user_id` | integer | not null, foreign key |
 | `message ` | text | not null |
 
-a `message` belongs_to a `host`
-a `message` belongs_to a `user`
+* a `message` belongs_to a `host`
+* a `message` belongs_to a `user`
 
 ## `Bookings`
 
