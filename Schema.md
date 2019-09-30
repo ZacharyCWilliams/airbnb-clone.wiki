@@ -75,4 +75,4 @@
 | `caption` | string | not null |
 | `listing_id` | integer | not null, foreign key |
 
-a photo belongs_to a `listing`
+* a photo belongs_to a `listing`
