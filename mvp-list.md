@@ -32,8 +32,6 @@ Airbnb is an online marketplace where users/hosts can rent out and book homes.
 
 ## 7. Production README (04/13/2018, 0.5 days)
 
-BONUS:
-
-## 8. Add messaging functionality
+## 8. Add messaging functionality (Bonus)
 
 * users and hosts can message one another
