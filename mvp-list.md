@@ -2,7 +2,7 @@
 
 Airbnb is an online marketplace where users/hosts can rent out and book homes.
 
-## 1. Hosting on Heroku (1 day)
+## 1. Hosting on Heroku (0.5 day)
 
 ## 2. Account creation, login form, and profile creation (2 days)
 
