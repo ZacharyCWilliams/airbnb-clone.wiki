@@ -12,6 +12,8 @@
 | `message_id` | integer | not null, foreign key |
 | `wallet` | integer | not null |
 
+a user has_many `messages`
+
 ## `listings`
 
 |column name | data type | details|
@@ -25,6 +27,9 @@
 | `booking_id` | integer | not null, foreign key | 
 | `photo_id` | integer | not null, foreign key |
 
+a `listing` belongs_to a `host`
+a `listing` has_many `photos`
+
 ## `hosts`
 
 |column name | data type | details|
@@ -33,6 +38,9 @@
 | `name` | string | not null |
 | `message_id` | text | optional, foreign key |
 | `listing_id` | integer | not null, foreign key | 
+
+a host has_many `listings`
+a host has_many `messages`
 
 
 ## `messages`
@@ -43,6 +51,9 @@
 | `host_id` | integer | not null, foreign key |
 | `user_id` | integer | not null, foreign key |
 | `message ` | text | not null |
+
+a `message` belongs_to a `host`
+a `message` belongs_to a `user`
 
 ## `Bookings`
 
@@ -60,3 +71,5 @@
 | `url` | string | not null |
 | `caption` | string | not null |
 | `listing_id` | integer | not null, foreign key |
+
+a photo belongs_to a `listing`
