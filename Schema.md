@@ -11,7 +11,7 @@
 | `session_token` | string | not null, indexed, unique | 
 | `message_id` | integer | not null, foreign key |
 | `wallet` | integer | not null |
-| `listing_id`| integer | not null | 
+| `listing_id`| integer | not null, foreign key | 
 
 * a `user` has_many `messages`
 * a `user` has_many `listings` (user can save listings)
@@ -28,10 +28,12 @@
 | `host_id` | integer | not null, foreign key |
 | `booking_id` | integer | not null, foreign key | 
 | `photo_id` | integer | not null, foreign key |
+| `user_id` | integer | optional, foreign key |
 
 * a `listing` belongs_to a `host`
 * a `listing` has_many `photos`
 * a `listing` has_many `bookings`
+* a `listing` belongs_to a `user` (can be saved/booked by a user)
 
 ## `hosts`
 
