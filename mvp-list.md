@@ -22,6 +22,7 @@ Airbnb is an online marketplace where users/hosts can rent out and book homes.
 
 ## 5. Hosts (04/10/2018, 2 days)
 
+* Users can switch between user and host mode
 * Hosts can upload homes
 * Hosts can set up host profiles
 
