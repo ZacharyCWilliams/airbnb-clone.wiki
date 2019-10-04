@@ -25,5 +25,3 @@
 * `POST /api/homes/:listing_id/wishlist` - save a listing
 * `GET /api/homes/wishlist` - returns saved listings
 * `DELETE /api/homes/:listing_id/wishlist` - remove a saved listing
-
-Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder view. See Sample State.
