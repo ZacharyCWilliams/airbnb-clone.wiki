@@ -28,3 +28,5 @@ listings/[listingId]/edit
   *EditListingForm
 * `/users/:userId`
   * ProfileComponent
+
+protected vs unprotected (user has access?)
