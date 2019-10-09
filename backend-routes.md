@@ -6,7 +6,7 @@
 
 ### `users`
 
-* `GET /api/users/show/:id` - returns a users profile
+* `GET /api/users/:id` - returns a users profile
 * `POST /api/users` - sign up
 
 ### `session`
@@ -16,12 +16,8 @@
 
 ### `listings`
 
-* `GET /api/homes` - returns featured listings
-* `GET /api/location/homes` - returns listings filtered by location 
-* `GET /api/rooms/:id` - returns listing profile
-
-### `saved_listings`
-
-* `POST /api/homes/:listing_id/wishlist` - save a listing
-* `GET /api/homes/wishlist` - returns saved listings
-* `DELETE /api/homes/:listing_id/wishlist` - remove a saved listing
+* `GET /api/listings` - returns featured listings
+*  SHOW api/listings/id
+* CREATE 
+* UPDATE
+* DELETE
