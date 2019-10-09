@@ -7,7 +7,6 @@ Airbnb is an online marketplace where users/hosts can rent out and book homes.
 ## 2. Account creation, login form, and profile creation (2 days)
 
 * Users can sign up, sign in, and log out
-* Users can create a profile, upload a profile picture, and add an about me section
 * Users can't use certain features without logging in (save properties, book properties, contact hosts)
 
 ## 3. Find/Save Properties (04/06/2018, 2 days)
