@@ -6,7 +6,8 @@
         id: 1,
         title: "Elite designer modern suite",
         price: 99,
-        vacant: true
+        vacant: true,
+        host_id
       },
       2: {
         id: 2,
