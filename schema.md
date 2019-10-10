@@ -25,6 +25,8 @@
 | `booking_id` | integer | not null, foreign key | 
 | `user_id` | integer | optional, foreign key |
 | `status` | string | optional |
+|`lat`| string | not null|
+| `long`| string | not null | 
 
 * a `listing` belongs_to a `host`
 * a `listing` has_many `photos`
