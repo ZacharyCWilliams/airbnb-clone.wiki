@@ -18,7 +18,6 @@
 
 |column name | data type | details|
 | -- | -- | -- |
-| `id` | integer | not null, primary key |
 | `title` | string | not null |
 | `description` | text | not null | 
 | `price` | integer | not null |
