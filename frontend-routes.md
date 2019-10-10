@@ -20,11 +20,11 @@ The following routes, defined in App, will render components between NavBar and 
 * `/listings`
   * ListingIndex
     * ListingIndexItem
-* /listings/[:listingId]
+* `/listings/[:listingId]`
   * ListingsShow
 * listings/new
   * CreateListingForm
-listings/[listingId]/edit
+   * listings/[listingId]/edit
   *EditListingForm
 * `/users/:userId`
   * ProfileComponent
