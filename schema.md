@@ -14,7 +14,7 @@
 * a `user` has_many `messages`
 * a `user` has_many `listings` (user can save listings)
 
-## `listings`
+## `homes`
 
 |column name | data type | details|
 | -- | -- | -- |
