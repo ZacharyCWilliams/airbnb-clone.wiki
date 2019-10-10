@@ -22,9 +22,9 @@ The following routes, defined in App, will render components between NavBar and 
     * HomeIndexItem
 * `/homes/:homeId` (protected)
   * HomesShow
-* `listings/new` (protected)
+* `homes/new` (protected)
   * CreateHomeForm
-* `homes/:listingId/edit` (protected)
+* `homes/:homeId/edit` (protected)
   * EditHomeForm
 * `/users/:userId` (protected)
   * ProfileComponent
