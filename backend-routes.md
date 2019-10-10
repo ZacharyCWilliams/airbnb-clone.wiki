@@ -14,10 +14,10 @@
 * `POST /session` - log in
 * `DELETE /session` - log out
 
-### `listings`
+### `homes`
 
-* `GET /listings` - returns featured listings
-* `SHOW /listings/:id`
-* `POST /listings` 
-* `UPDATE /listings/:id`
-* `DELETE /listings/:id`
+* `GET /homes` - returns featured listings
+* `SHOW /homes/:id`
+* `POST /homes` 
+* `UPDATE /homes/:id`
+* `DELETE /homes/:id`
