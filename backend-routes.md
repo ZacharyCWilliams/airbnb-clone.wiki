@@ -6,18 +6,18 @@
 
 ### `users`
 
-* `GET /api/users/:id` - returns a users profile
-* `POST /api/users` - sign up
+* `GET /users/:id` - returns a users profile
+* `POST /users` - sign up
 
 ### `session`
 
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
+* `POST /session` - log in
+* `DELETE /session` - log out
 
 ### `listings`
 
 * `GET /listings` - returns featured listings
 * `SHOW /listings/:id`
-* `CREATE /listings` 
+* `POST /listings` 
 * `UPDATE /listings/:id`
 * `DELETE /listings/:id`
