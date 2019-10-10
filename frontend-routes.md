@@ -25,7 +25,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `listings/new` (protected)
   * CreateListingForm
    * `listings/[listingId]/edit`
-  *EditListingForm
+  * EditListingForm
 * `/users/:userId` (protected)
   * ProfileComponent
 
