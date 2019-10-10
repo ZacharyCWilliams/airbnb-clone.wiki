@@ -4,7 +4,7 @@ Airbnb is an online marketplace where users/hosts can rent out and book homes.
 
 ## 1. Hosting on Heroku (0.5 day)
 
-## 2. Account creation, login form, and profile creation (2 days)
+## 2. Account creation and login form (2 days)
 
 * Users can sign up, sign in, and log out
 * Users can't use certain features without logging in (save properties, book properties, contact hosts)
@@ -30,5 +30,7 @@ Airbnb is an online marketplace where users/hosts can rent out and book homes.
 ## 7. Production README (04/13/2018, 0.5 days)
 
 ## 8. Add messaging functionality (Bonus)
+
+## 9. User profiles (Bonus)
 
 * users and hosts can message one another
