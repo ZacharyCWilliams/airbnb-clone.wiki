@@ -1,7 +1,3 @@
-- users are hosts (can delete hosts table)
-- delete wallet in users table (auto booking)
-- status string on bookings (pending, approved, denied)
-
 # Database Schema
 
 ## `users`
@@ -13,7 +9,6 @@
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique | 
 | `message_id` | integer | not null, foreign key |
-| `wallet` | integer | not null |
 | `listing_id`| integer | not null, foreign key | 
 
 * a `user` has_many `messages`
@@ -30,6 +25,7 @@
 | `host_id` | integer | not null, foreign key |
 | `booking_id` | integer | not null, foreign key | 
 | `user_id` | integer | optional, foreign key |
+| `status` | string | optional |
 
 * a `listing` belongs_to a `host`
 * a `listing` has_many `photos`
