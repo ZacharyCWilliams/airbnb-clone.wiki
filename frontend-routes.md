@@ -17,15 +17,15 @@ The following routes, defined in App, will render components between NavBar and 
   * SessionForm
 * `/signup` (unprotected)
   * SessionForm
-* `/listings` (protected)
-  * ListingIndex
-    * ListingIndexItem
-* `/listings/:listingId` (protected)
-  * ListingsShow
+* `/homes` (protected)
+  * HomeIndex
+    * HomeIndexItem
+* `/homes/:homeId` (protected)
+  * HomesShow
 * `listings/new` (protected)
-  * CreateListingForm
-* `listings/:listingId/edit`
-  * EditListingForm
+  * CreateHomeForm
+* `homes/:listingId/edit`
+  * EditHomeForm
 * `/users/:userId` (protected)
   * ProfileComponent
 
