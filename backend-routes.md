@@ -6,18 +6,18 @@
 
 ### `users`
 
-* `GET /users/:id` - returns a users profile
-* `POST /users` - sign up
+* `GET api/users/:id` - returns a users profile
+* `POST api/users` - sign up
 
 ### `session`
 
-* `POST /session` - log in
-* `DELETE /session` - log out
+* `POST api/session` - log in
+* `DELETE api/session` - log out
 
 ### `homes`
 
-* `GET /homes` - returns featured listings
-* `SHOW /homes/:id`
-* `POST /homes` 
-* `UPDATE /homes/:id`
-* `DELETE /homes/:id`
+* `GET api/homes` - returns featured listings
+* `SHOW api/homes/:id`
+* `POST api/homes` 
+* `UPDATE api/homes/:id`
+* `DELETE api/homes/:id`
