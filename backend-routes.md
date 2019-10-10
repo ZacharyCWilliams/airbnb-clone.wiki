@@ -16,8 +16,8 @@
 
 ### `listings`
 
-* `GET /api/listings` - returns featured listings
-*  SHOW api/listings/id
-* CREATE 
-* UPDATE
-* DELETE
+* `GET /listings` - returns featured listings
+* `SHOW /listings/:id`
+* `CREATE /listings` 
+* `UPDATE /listings/:id`
+* `DELETE /listings/:id`
