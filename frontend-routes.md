@@ -13,20 +13,20 @@ The following routes, defined in App, will render components between NavBar and 
 
 * `/`
   * Splash
-* `/login`
+* `/login` (unprotected)
   * SessionForm
-* `/signup`
+* `/signup` (unprotected)
   * SessionForm
-* `/listings`
+* `/listings` (protected)
   * ListingIndex
     * ListingIndexItem
-* `/listings/[:listingId]`
+* `/listings/[:listingId]` (protected)
   * ListingsShow
-* listings/new
+* `listings/new` (protected)
   * CreateListingForm
-   * listings/[listingId]/edit
+   * `listings/[listingId]/edit`
   *EditListingForm
-* `/users/:userId`
+* `/users/:userId` (protected)
   * ProfileComponent
 
 protected vs unprotected (user has access?)
