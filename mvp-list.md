@@ -9,11 +9,11 @@ Airbnb is an online marketplace where users/hosts can rent out and book homes.
 * Users can sign up, sign in, and log out
 * Users can't use certain features without logging in (save properties, book properties, contact hosts)
 
-## 3. Find/Save Listings (2 days)
+## 3. Find/Save Homes (2 days)
 
-* Logged in users can search for listings based off location
-* Logged in users can visit a listing profile
-* Logged in users can save a listing to their saved listings section
+* Logged in users can search for homes based off location
+* Logged in users can visit a home profile
+* Logged in users can save a home to their saved listings section
 
 ## 4. Dashboard (04/11/2018, 1 day)
 
